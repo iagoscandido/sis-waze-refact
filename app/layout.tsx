@@ -1,33 +1,33 @@
 import type { Metadata } from "next";
-import Providers from "@/lib/providers";
+import { overpass, overpassMono } from "./fonts";
 import "./globals.css";
+import { SiteFooter } from "@/components/site-footer";
+import { SiteHeader } from "@/components/site-header";
 
 export const metadata: Metadata = {
-  title: "Plataforma de monitoramento",
+  title: "Fora do Normal | Trânsito no Rio de Janeiro",
   description:
-    "Plataforma de monitoramento de rotas e irregularidade no trânsito com a fonte de dados do Waze Partner",
+    "Trechos com trânsito fora do normal na região metropolitana do Rio de Janeiro, com dados públicos do Waze.",
 };
 
-export const experimental_ppr = true;
-
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="pt-BR" suppressHydrationWarning>
-      <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link
-          rel="icon"
-          href="/waze-brands-solid-full.svg"
-          sizes="any"
-          type="image/svg+xml"
-        />
-      </head>
-      <body className={`antialiased`}>
-        <Providers>{children}</Providers>
+    <html
+      lang="pt-BR"
+      data-scroll-behavior="smooth"
+      className={`${overpass.variable} ${overpassMono.variable}`}
+    >
+      <body className="min-h-dvh bg-paper font-sans text-ink antialiased">
+        <a href="#conteudo" className="skip-link">
+          Pular para o conteúdo
+        </a>
+        <div className="flex min-h-dvh flex-col">
+          <SiteHeader />
+          <main id="conteudo" className="flex-1">
+            {children}
+          </main>
+          <SiteFooter />
+        </div>
       </body>
     </html>
   );
