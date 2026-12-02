@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T04:15:10Z",
+  "title": "Design System: Fora do Normal",
+  "extensions": {
+    "colorMeta": {
+      "warm-paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "oklch(96.1% 0.008 91.5)",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#262522",
+          "#43423e",
+          "#63615c",
+          "#84827d",
+          "#a6a5a0",
+          "#cac9c5",
+          "#efeeec"
+        ]
+      },
+      "warm-surface": {
+        "role": "neutral",
+        "displayName": "Warm Surface",
+        "canonical": "oklch(99.4% 0.007 88.6)",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#262523",
+          "#43423e",
+          "#63615d",
+          "#84827e",
+          "#a6a5a1",
+          "#cac9c6",
+          "#efeeed"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(20.9% 0.010 268.2)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242528",
+          "#404247",
+          "#5f6167",
+          "#808289",
+          "#a2a5ab",
+          "#c7c9cd",
+          "#edeef1"
+        ]
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "oklch(50.5% 0.019 262.7)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#22252b",
+          "#3d424b",
+          "#5c616c",
+          "#7c838e",
+          "#a0a5b0",
+          "#c5c9d1",
+          "#eceef3"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(88.0% 0.017 88.0)",
+        "tonalRamp": [
+          "#0c0b08",
+          "#27251f",
+          "#454239",
+          "#656157",
+          "#868277",
+          "#a9a59b",
+          "#ccc9c1",
+          "#f0eeea"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "oklch(81.6% 0.022 86.0)",
+        "tonalRamp": [
+          "#0d0b08",
+          "#28251d",
+          "#464137",
+          "#676153",
+          "#888274",
+          "#aaa498",
+          "#cdc9bf",
+          "#f1eee9"
+        ]
+      },
+      "sea-teal": {
+        "role": "primary",
+        "displayName": "Sea Teal",
+        "canonical": "oklch(43.0% 0.070 208.7)",
+        "tonalRamp": [
+          "#010e11",
+          "#022b30",
+          "#0e4b53",
+          "#296c76",
+          "#4d8e98",
+          "#78b0b9",
+          "#a9d2d8",
+          "#ddf3f7"
+        ]
+      },
+      "sea-teal-ink": {
+        "role": "on-primary",
+        "displayName": "Sea Teal Ink",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "sea-teal-soft": {
+        "role": "primary-soft",
+        "displayName": "Sea Teal Soft",
+        "canonical": "oklch(93.1% 0.017 192.3)",
+        "tonalRamp": [
+          "#080c0c",
+          "#1f2726",
+          "#394544",
+          "#576464",
+          "#778685",
+          "#9ba8a7",
+          "#c2cbcb",
+          "#eaf0ef"
+        ]
+      },
+      "live-green": {
+        "role": "status",
+        "displayName": "Live Green",
+        "canonical": "oklch(48.9% 0.092 161.2)",
+        "tonalRamp": [
+          "#000f07",
+          "#002d1c",
+          "#0a4f34",
+          "#267150",
+          "#4b9371",
+          "#77b595",
+          "#a8d5bd",
+          "#ddf6e8"
+        ]
+      },
+      "critical-red": {
+        "role": "severity",
+        "displayName": "Critical Red",
+        "canonical": "oklch(50.1% 0.178 28.7)",
+        "tonalRamp": [
+          "#1f0000",
+          "#4e0000",
+          "#800304",
+          "#af251d",
+          "#d74d40",
+          "#f67b6c",
+          "#ffad9f",
+          "#ffe0d7"
+        ]
+      },
+      "high-amber": {
+        "role": "severity",
+        "displayName": "High Amber",
+        "canonical": "oklch(55.5% 0.146 49.0)",
+        "tonalRamp": [
+          "#1b0400",
+          "#461100",
+          "#732500",
+          "#9e4100",
+          "#c56426",
+          "#e48c5b",
+          "#fbb894",
+          "#ffe5d1"
+        ]
+      },
+      "medium-ochre": {
+        "role": "severity",
+        "displayName": "Medium Ochre",
+        "canonical": "oklch(52.2% 0.108 79.7)",
+        "tonalRamp": [
+          "#130900",
+          "#362000",
+          "#5b3b00",
+          "#815900",
+          "#a47a2c",
+          "#c49f5f",
+          "#e1c597",
+          "#fcecd3"
+        ]
+      },
+      "mild-cyan": {
+        "role": "severity",
+        "displayName": "Mild Cyan",
+        "canonical": "oklch(52.0% 0.094 223.1)",
+        "tonalRamp": [
+          "#000e15",
+          "#002b3a",
+          "#004a61",
+          "#006c87",
+          "#378eab",
+          "#69b0ca",
+          "#9fd2e6",
+          "#d8f4ff"
+        ]
+      },
+      "low-green": {
+        "role": "severity",
+        "displayName": "Low Green",
+        "canonical": "oklch(49.0% 0.084 159.2)",
+        "tonalRamp": [
+          "#020f07",
+          "#072d1b",
+          "#174d34",
+          "#317050",
+          "#549270",
+          "#7db395",
+          "#acd4bd",
+          "#dff5e7"
+        ]
+      },
+      "neutral-gray": {
+        "role": "severity",
+        "displayName": "Neutral Gray",
+        "canonical": "oklch(55.1% 0.023 264.4)",
+        "tonalRamp": [
+          "#090b0f",
+          "#21252c",
+          "#3d424d",
+          "#5b616f",
+          "#7b8291",
+          "#9fa5b2",
+          "#c4c9d3",
+          "#eceef4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Título da página no desktop."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Título da página no mobile."
+      },
+      "statistic": {
+        "displayName": "Statistic",
+        "purpose": "Total de trechos no resumo."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "Pior atraso e horário no resumo."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Título da lista, nome da rua e títulos de estado."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Parágrafo de abertura, cidade, causa e textos de apoio."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Textos auxiliares e link do estado vazio."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Data do resumo, contagens e ordem da lista."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Rótulos de resumo, cabeçalho da tabela e \"Ordenar\"."
+      },
+      "measurement": {
+        "displayName": "Measurement",
+        "purpose": "Velocidade, atraso, percentual, extensão e contagens."
+      }
+    },
+    "shadows": [
+      {
+        "name": "filter-bar",
+        "value": "0 12px 24px -20px rgb(22 24 29 / 45%)",
+        "purpose": "Única sombra do sistema, na barra de filtros fixa."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state-transition",
+        "value": "150ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Hover e foco de botões, chips e links."
+      },
+      {
+        "name": "road-draw",
+        "value": "700ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Traço do glifo de via nos oito primeiros itens."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ação principal em erro e estado vazio. Fundo Ink, texto Warm Paper e hover Sea Teal.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 11a8 8 0 1 0-2.3 6.7\"/><path d=\"M20 4v7h-7\"/></svg>Tentar novamente</button>",
+      "css": ".ds-btn-primary {\n  display: inline-flex;\n  align-items: center;\n  gap: 8px;\n  height: 36px;\n  padding: 0 14px;\n  border: 0;\n  border-radius: 6px;\n  background: var(--ink, #16181d);\n  color: var(--paper, #f4f2ec);\n  font-family: \"Overpass\", ui-sans-serif, system-ui, sans-serif;\n  font-size: 13px;\n  font-weight: 500;\n  cursor: pointer;\n  transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1);\n}\n.ds-btn-primary:hover { background: var(--accent, #0e5a64); color: var(--paper, #f4f2ec); }\n.ds-btn-primary:focus-visible { outline: 2px solid var(--accent, #0e5a64); outline-offset: 3px; }\n.ds-btn-primary svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Saída por linha para o Waze. Contorno Hairline, fundo Warm Surface e hover Sea Teal.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>Waze<svg class=\"ds-btn-outline-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 17 17 7\"/><path d=\"M8 7h9v9\"/></svg></a>",
+      "css": ".ds-btn-outline {\n  display: inline-flex;\n  align-items: center;\n  gap: 6px;\n  height: 32px;\n  padding: 0 10px;\n  border: 1px solid var(--rule, #dcd7cb);\n  border-radius: 6px;\n  background: var(--surface, #fffdf8);\n  color: var(--ink, #16181d);\n  font-family: \"Overpass\", ui-sans-serif, system-ui, sans-serif;\n  font-size: 12px;\n  font-weight: 500;\n  text-decoration: none;\n  transition: border-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1);\n}\n.ds-btn-outline:hover { border-color: var(--accent, #0e5a64); color: var(--accent, #0e5a64); }\n.ds-btn-outline:focus-visible { outline: 2px solid var(--accent, #0e5a64); outline-offset: 3px; }\n.ds-btn-outline svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }\n.ds-btn-outline .ds-btn-outline-arrow { width: 12px; height: 12px; color: var(--muted, #5f6570); }"
+    },
+    {
+      "name": "City Chip",
+      "kind": "chip",
+      "refersTo": "chip-filter-active",
+      "description": "Filtro por cidade. O ativo usa Ink e Warm Paper; os demais ficam planos até o hover.",
+      "html": "<nav class=\"ds-chips\" aria-label=\"Filtrar por cidade\"><a class=\"ds-chip is-active\" href=\"#\" aria-current=\"true\">Rio de Janeiro <span>52</span></a><a class=\"ds-chip\" href=\"#\">Todas <span>90</span></a><a class=\"ds-chip\" href=\"#\">Itambi (Itaboraí) <span>14</span></a></nav>",
+      "css": ".ds-chips {\n  display: flex;\n  gap: 6px;\n  overflow-x: auto;\n  padding-bottom: 4px;\n  scrollbar-width: none;\n}\n.ds-chips::-webkit-scrollbar { display: none; }\n.ds-chip {\n  display: inline-flex;\n  flex-shrink: 0;\n  align-items: center;\n  gap: 6px;\n  padding: 6px 10px;\n  border: 1px solid transparent;\n  border-radius: 6px;\n  color: var(--muted, #5f6570);\n  font-family: \"Overpass\", ui-sans-serif, system-ui, sans-serif;\n  font-size: 12px;\n  font-weight: 500;\n  text-decoration: none;\n  white-space: nowrap;\n  transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1), border-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1);\n}\n.ds-chip span {\n  color: var(--muted, #5f6570);\n  font-family: \"Overpass Mono\", ui-monospace, SFMono-Regular, monospace;\n  font-size: 11px;\n  font-variant-numeric: tabular-nums;\n}\n.ds-chip:hover { border-color: var(--rule, #dcd7cb); background: var(--surface, #fffdf8); color: var(--ink, #16181d); }\n.ds-chip:focus-visible { outline: 2px solid var(--accent, #0e5a64); outline-offset: 3px; }\n.ds-chip.is-active { border-color: var(--ink, #16181d); background: var(--ink, #16181d); color: var(--paper, #f4f2ec); }\n.ds-chip.is-active span { color: var(--paper, #f4f2ec); opacity: 0.7; }"
+    },
+    {
+      "name": "Sort Segmented Control",
+      "kind": "nav",
+      "description": "Ordenação da lista em três opções: impacto, rua e extensão.",
+      "html": "<nav class=\"ds-sort\" aria-label=\"Ordenar trechos\"><a class=\"ds-sort-item is-active\" href=\"#\" aria-current=\"true\">Impacto</a><a class=\"ds-sort-item\" href=\"#\">Rua</a><a class=\"ds-sort-item\" href=\"#\">Extensão</a></nav>",
+      "css": ".ds-sort {\n  display: inline-flex;\n  padding: 2px;\n  border: 1px solid var(--rule, #dcd7cb);\n  border-radius: 6px;\n  background: var(--surface, #fffdf8);\n}\n.ds-sort-item {\n  padding: 4px 8px;\n  border-radius: 4px;\n  color: var(--muted, #5f6570);\n  font-family: \"Overpass\", ui-sans-serif, system-ui, sans-serif;\n  font-size: 12px;\n  font-weight: 500;\n  text-decoration: none;\n  transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1);\n}\n.ds-sort-item:hover { color: var(--ink, #16181d); }\n.ds-sort-item:focus-visible { outline: 2px solid var(--accent, #0e5a64); outline-offset: 2px; }\n.ds-sort-item.is-active { background: var(--ink, #16181d); color: var(--paper, #f4f2ec); }"
+    },
+    {
+      "name": "Severity Pill",
+      "kind": "chip",
+      "description": "Gravidade sempre com rótulo, ponto e cor derivada do nível.",
+      "html": "<span class=\"ds-severity\" style=\"--severity:#8a6100\"><span class=\"ds-severity-dot\"></span>Moderado</span>",
+      "css": ".ds-severity {\n  display: inline-flex;\n  align-items: center;\n  gap: 6px;\n  padding: 2px 8px;\n  border: 1px solid color-mix(in srgb, var(--severity, #8a6100) 30%, var(--surface, #fffdf8));\n  border-radius: 9999px;\n  background: color-mix(in srgb, var(--severity, #8a6100) 11%, var(--surface, #fffdf8));\n  color: color-mix(in srgb, var(--severity, #8a6100) 78%, var(--ink, #16181d));\n  font-family: \"Overpass\", ui-sans-serif, system-ui, sans-serif;\n  font-size: 11px;\n  font-weight: 600;\n  line-height: 16px;\n  white-space: nowrap;\n}\n.ds-severity-dot { width: 6px; height: 6px; border-radius: 9999px; background: var(--severity, #8a6100); }"
+    },
+    {
+      "name": "Transit Row",
+      "kind": "custom",
+      "description": "Componente assinatura: glifo, rua, situação, medidas, extensão e saída para o Waze.",
+      "html": "<article class=\"ds-row\" style=\"--severity:#8a6100\">\n  <div class=\"ds-row-glyph\" aria-hidden=\"true\">\n    <svg viewBox=\"0 0 56 32\" focusable=\"false\">\n      <path d=\"M6 24 C 16 24, 18 8, 28 8 S 40 24, 50 24\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.16\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n      <path d=\"M6 24 C 16 24, 18 8, 28 8 S 40 24, 50 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n      <circle cx=\"6\" cy=\"24\" r=\"2\" fill=\"var(--surface, #fffdf8)\" stroke=\"currentColor\" stroke-width=\"1.5\"/>\n      <circle cx=\"50\" cy=\"24\" r=\"2\" fill=\"currentColor\"/>\n    </svg>\n  </div>\n  <div class=\"ds-row-street\">\n    <h3>Av. Maria Teresa</h3>\n    <p>Rio de Janeiro · Trânsito intenso</p>\n  </div>\n  <div class=\"ds-row-situation\">\n    <span class=\"ds-row-pill\"><span></span>Moderado</span>\n  </div>\n  <div class=\"ds-row-metrics\">\n    <div class=\"ds-row-speed\">\n      <p class=\"ds-row-value\">4,9 km/h <span>agora</span></p>\n      <p class=\"ds-row-sub\">20,5 km/h normal</p>\n    </div>\n    <div class=\"ds-row-delay\">\n      <p class=\"ds-row-value\">1 min 46 s</p>\n      <p class=\"ds-row-sub\">76% abaixo do normal</p>\n    </div>\n    <div class=\"ds-row-length\">\n      <p class=\"ds-row-value\">189 m</p>\n      <p class=\"ds-row-sub\">extensão</p>\n    </div>\n  </div>\n  <div class=\"ds-row-link\">\n    <a href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>Waze<svg class=\"ds-row-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 17 17 7\"/><path d=\"M8 7h9v9\"/></svg></a>\n  </div>\n</article>",
+      "css": ".ds-row {\n  display: grid;\n  grid-template-columns: 56px minmax(0, 1fr) auto;\n  grid-template-areas: \"glyph street street\" \"glyph situation link\" \"metrics metrics metrics\";\n  gap: 12px 16px;\n  align-items: start;\n  padding: 20px 0;\n  border-bottom: 1px solid var(--rule, #dcd7cb);\n  color: var(--ink, #16181d);\n  font-family: \"Overpass\", ui-sans-serif, system-ui, sans-serif;\n}\n.ds-row-glyph { grid-area: glyph; align-self: center; width: 56px; height: 32px; color: var(--severity, #8a6100); }\n.ds-row-glyph svg { display: block; width: 100%; height: 100%; }\n.ds-row-street { grid-area: street; min-width: 0; }\n.ds-row-street h3 { margin: 0; font-size: 15px; font-weight: 600; line-height: 24px; letter-spacing: -0.01em; }\n.ds-row-street p { margin: 2px 0 0; font-size: 13px; line-height: 20px; color: var(--muted, #5f6570); }\n.ds-row-situation { grid-area: situation; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }\n.ds-row-pill {\n  display: inline-flex;\n  align-items: center;\n  gap: 6px;\n  padding: 2px 8px;\n  border: 1px solid color-mix(in srgb, var(--severity, #8a6100) 30%, var(--surface, #fffdf8));\n  border-radius: 9999px;\n  background: color-mix(in srgb, var(--severity, #8a6100) 11%, var(--surface, #fffdf8));\n  color: color-mix(in srgb, var(--severity, #8a6100) 78%, var(--ink, #16181d));\n  font-size: 11px;\n  font-weight: 600;\n  line-height: 16px;\n  white-space: nowrap;\n}\n.ds-row-pill span { width: 6px; height: 6px; border-radius: 9999px; background: var(--severity, #8a6100); }\n.ds-row-metrics { grid-area: metrics; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 16px; }\n.ds-row-value { margin: 0; font-family: \"Overpass Mono\", ui-monospace, SFMono-Regular, monospace; font-size: 13px; font-weight: 500; line-height: 20px; font-variant-numeric: tabular-nums; }\n.ds-row-value span { font-family: \"Overpass\", ui-sans-serif, system-ui, sans-serif; font-size: 11px; font-weight: 400; color: var(--muted, #5f6570); }\n.ds-row-sub { margin: 0; font-size: 11px; line-height: 20px; color: var(--muted, #5f6570); }\n.ds-row-link { grid-area: link; align-self: center; justify-self: end; }\n.ds-row-link a {\n  display: inline-flex;\n  align-items: center;\n  gap: 6px;\n  height: 32px;\n  padding: 0 10px;\n  border: 1px solid var(--rule, #dcd7cb);\n  border-radius: 6px;\n  background: var(--surface, #fffdf8);\n  color: var(--ink, #16181d);\n  font-size: 12px;\n  font-weight: 500;\n  text-decoration: none;\n  transition: border-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1);\n}\n.ds-row-link a:hover { border-color: var(--accent, #0e5a64); color: var(--accent, #0e5a64); }\n.ds-row-link a:focus-visible { outline: 2px solid var(--accent, #0e5a64); outline-offset: 3px; }\n.ds-row-link svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }\n.ds-row-link .ds-row-arrow { width: 12px; height: 12px; color: var(--muted, #5f6570); }\n@media (min-width: 768px) {\n  .ds-row {\n    grid-template-columns: 56px minmax(0, 1.5fr) minmax(0, 1.1fr) minmax(0, 1fr) 104px 88px 88px;\n    grid-template-areas: \"glyph street situation speed delay length link\";\n    align-items: center;\n    gap: 16px;\n  }\n  .ds-row-metrics { display: contents; }\n  .ds-row-speed { grid-area: speed; }\n  .ds-row-delay { grid-area: delay; }\n  .ds-row-length { grid-area: length; }\n}"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "description": "Cabeçalho de 64px com wordmark, indicador de dados públicos e saída para o Waze.",
+      "html": "<header class=\"ds-header\"><div class=\"ds-header-inner\"><a class=\"ds-wordmark\" href=\"#\">fora do normal<span>.</span></a><div class=\"ds-header-meta\"><span class=\"ds-live\"><span></span>dados públicos</span><a class=\"ds-waze\" href=\"#\">Waze<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 17 17 7\"/><path d=\"M8 7h9v9\"/></svg></a></div></div></header>",
+      "css": ".ds-header { border-bottom: 1px solid var(--rule, #dcd7cb); font-family: \"Overpass\", ui-sans-serif, system-ui, sans-serif; }\n.ds-header-inner {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 16px;\n  height: 64px;\n  max-width: 1152px;\n  margin: 0 auto;\n  padding: 0 24px;\n}\n.ds-wordmark { color: var(--ink, #16181d); font-size: 15px; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; }\n.ds-wordmark span { color: var(--accent, #0e5a64); }\n.ds-header-meta { display: flex; align-items: center; gap: 16px; color: var(--muted, #5f6570); font-size: 13px; }\n.ds-live { display: inline-flex; align-items: center; gap: 6px; }\n.ds-live span { width: 6px; height: 6px; border-radius: 9999px; background: var(--live, #23704f); }\n.ds-waze { display: inline-flex; align-items: center; gap: 4px; color: var(--ink, #16181d); font-weight: 500; text-decoration: none; transition: color 150ms cubic-bezier(0.4, 0, 0.2, 1); }\n.ds-waze:hover { color: var(--accent, #0e5a64); }\n.ds-waze:focus-visible { outline: 2px solid var(--accent, #0e5a64); outline-offset: 3px; }\n.ds-waze svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }"
+    },
+    {
+      "name": "Summary Strip",
+      "kind": "custom",
+      "description": "Resumo da situação com total, pior atraso, atualização e distribuição de gravidade.",
+      "html": "<div class=\"ds-summary\">\n  <dl class=\"ds-summary-grid\">\n    <div class=\"ds-summary-total\">\n      <dt>Trechos fora do normal</dt>\n      <dd><strong>90</strong><span>em toda a região</span></dd>\n    </div>\n    <div class=\"ds-summary-cell\">\n      <dt>Pior atraso</dt>\n      <dd class=\"ds-summary-stat\">7 min 55 s</dd>\n    </div>\n    <div class=\"ds-summary-cell\">\n      <dt>Atualizado</dt>\n      <dd class=\"ds-summary-stat\">00:57 <span>02 de dez.</span></dd>\n    </div>\n  </dl>\n  <div class=\"ds-severity-bar\">\n    <span>Gravidade</span>\n    <span class=\"ds-severity-item\" style=\"--severity:#b3261e\"><span></span>Parado <b>76</b></span>\n    <span class=\"ds-severity-item\" style=\"--severity:#8a6100\"><span></span>Moderado <b>4</b></span>\n    <span class=\"ds-severity-item\" style=\"--severity:#0e7490\"><span></span>Leve <b>6</b></span>\n  </div>\n</div>",
+      "css": ".ds-summary {\n  border-top: 1px solid var(--rule, #dcd7cb);\n  border-bottom: 1px solid var(--rule, #dcd7cb);\n  color: var(--ink, #16181d);\n  font-family: \"Overpass\", ui-sans-serif, system-ui, sans-serif;\n}\n.ds-summary-grid {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 16px;\n  margin: 0;\n  padding: 16px 0;\n}\n.ds-summary-grid dt {\n  color: var(--muted, #5f6570);\n  font-size: 11px;\n  font-weight: 600;\n  letter-spacing: 0.12em;\n  text-transform: uppercase;\n}\n.ds-summary-grid dd { margin: 4px 0 0; }\n.ds-summary-total { grid-column: span 2; }\n.ds-summary-total dd { display: flex; align-items: baseline; gap: 8px; }\n.ds-summary-total strong { font-family: \"Overpass Mono\", ui-monospace, SFMono-Regular, monospace; font-size: 36px; font-weight: 600; letter-spacing: -0.04em; line-height: 1.1; font-variant-numeric: tabular-nums; }\n.ds-summary-total span { color: var(--muted, #5f6570); font-size: 13px; line-height: 20px; }\n.ds-summary-stat { font-family: \"Overpass Mono\", ui-monospace, SFMono-Regular, monospace; font-size: 24px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.3; font-variant-numeric: tabular-nums; }\n.ds-summary-stat span { font-family: \"Overpass\", ui-sans-serif, system-ui, sans-serif; font-size: 12px; color: var(--muted, #5f6570); }\n.ds-severity-bar {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 8px 16px;\n  padding: 12px 0;\n  border-top: 1px solid var(--rule, #dcd7cb);\n  font-size: 12px;\n}\n.ds-severity-bar > span:first-child { color: var(--muted, #5f6570); font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }\n.ds-severity-item { display: inline-flex; align-items: center; gap: 6px; }\n.ds-severity-item > span { width: 8px; height: 8px; border-radius: 9999px; background: var(--severity, #b3261e); }\n.ds-severity-item b { color: var(--muted, #5f6570); font-family: \"Overpass Mono\", ui-monospace, SFMono-Regular, monospace; font-size: 11px; font-weight: 400; font-variant-numeric: tabular-nums; }\n@media (min-width: 640px) {\n  .ds-summary-grid { grid-template-columns: 1.4fr 1fr 1fr; gap: 0; padding: 20px 0; }\n  .ds-summary-total { grid-column: span 1; padding-right: 24px; }\n  .ds-summary-cell { padding-left: 24px; border-left: 1px solid var(--rule, #dcd7cb); }\n}"
+    },
+    {
+      "name": "State Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Painel para erro, estado vazio e 404. Plano, com borda Hairline e raio de 12px.",
+      "html": "<div class=\"ds-panel\">\n  <span class=\"ds-panel-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3 3 19h18L12 3Z\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/></svg></span>\n  <h2>Não foi possível carregar os dados</h2>\n  <p>A fonte do Waze pode estar temporariamente indisponível.</p>\n  <button class=\"ds-btn-primary\" type=\"button\">Tentar novamente</button>\n</div>",
+      "css": ".ds-panel {\n  max-width: 576px;\n  padding: 32px;\n  border: 1px solid var(--rule, #dcd7cb);\n  border-radius: 12px;\n  background: var(--surface, #fffdf8);\n  color: var(--ink, #16181d);\n  font-family: \"Overpass\", ui-sans-serif, system-ui, sans-serif;\n}\n.ds-panel-icon {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  width: 40px;\n  height: 40px;\n  border-radius: 9999px;\n  background: color-mix(in srgb, var(--critical, #b3261e) 10%, var(--surface, #fffdf8));\n  color: var(--critical, #b3261e);\n}\n.ds-panel-icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }\n.ds-panel h2 { margin: 16px 0 0; font-size: 24px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.3; }\n.ds-panel p { margin: 8px 0 0; color: var(--muted, #5f6570); font-size: 15px; line-height: 28px; }\n.ds-panel .ds-btn-primary {\n  display: inline-flex;\n  align-items: center;\n  gap: 8px;\n  height: 36px;\n  margin-top: 24px;\n  padding: 0 14px;\n  border: 0;\n  border-radius: 6px;\n  background: var(--ink, #16181d);\n  color: var(--paper, #f4f2ec);\n  font-family: \"Overpass\", ui-sans-serif, system-ui, sans-serif;\n  font-size: 13px;\n  font-weight: 500;\n  cursor: pointer;\n  transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1), color 150ms cubic-bezier(0.4, 0, 0.2, 1);\n}\n.ds-panel .ds-btn-primary:hover { background: var(--accent, #0e5a64); color: var(--paper, #f4f2ec); }\n.ds-panel .ds-btn-primary:focus-visible { outline: 2px solid var(--accent, #0e5a64); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Traffic Ledger",
+    "overview": "O sistema trata o trânsito ao vivo como um registro público: papel quente, tinta, linhas finas e medidas em monoespaçada. A tela é um painel convencional com disciplina editorial, feito para ler de cima para baixo e decidir rápido. Ela recusa o dashboard de pôster e a interface que começa pelo mapa.\n\nA leitura tem uma ordem fixa: primeiro o resumo da situação, depois o filtro por cidade e a ordenação, por fim as linhas. Cada linha é a unidade do produto, não um cartão. A cor saturada pertence à gravidade; o restante da tela fica no papel quente, na tinta e no verde-azulado do acento.",
+    "keyCharacteristics": [
+      "Papel quente e superfície levemente mais clara, sem branco puro e sem cinza azulado.",
+      "Um único acento, o verde-azulado do mar, para links, foco e hover.",
+      "Vermelho, âmbar, ocre, ciano e verde reservados para a gravidade, sempre acompanhados de texto.",
+      "Linhas densas separadas por fios de 1px, com medidas em Overpass Mono e numerais tabulares.",
+      "Uma única sombra, na barra de filtros fixa. O resto é plano."
+    ],
+    "rules": [
+      {
+        "name": "The Severity Monopoly Rule",
+        "body": "Cor saturada só comunica gravidade ou tendência. O acento é verde-azulado e não disputa com vermelho, âmbar e verde na lista.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warm Paper Rule",
+        "body": "Não existe branco puro nem cinza azulado. O ponto mais claro da interface é a superfície #fffdf8.",
+        "section": "colors"
+      },
+      {
+        "name": "The Measurement Rule",
+        "body": "Todo número que pode ser comparado usa Overpass Mono com numerais tabulares. Texto corrido usa Overpass.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two-Face Rule",
+        "body": "Só existem duas famílias. Não introduza uma terceira face para títulos, números ou navegação.",
+        "section": "typography"
+      },
+      {
+        "name": "The Row First Rule",
+        "body": "A lista é feita de linhas separadas por fios. Cartões por linha, cartões aninhados e grades de cartões não pertencem a esta tela.",
+        "section": "layout"
+      },
+      {
+        "name": "The One Elevation Rule",
+        "body": "Só a barra de filtros projeta sombra. Linhas, painéis e chips ficam planos.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Use papel quente, superfície quente, tinta e fios de 1px como base.",
+      "Mantenha a cor de gravidade acompanhada de texto e de um ponto ou pílula.",
+      "Use Overpass Mono e numerais tabulares em toda medida comparável.",
+      "Mostre dados ausentes como \"n/d\", \"sem medição\" ou \"sem referência\". Nunca invente um número.",
+      "Preserve a linha como unidade e a barra de filtros fixa com a única sombra do sistema.",
+      "Mantenha o glifo de via como o único desenho e limite a animação aos primeiros oito itens."
+    ],
+    "donts": [
+      "Não use branco puro, cinza azulado ou uma segunda cor de acento.",
+      "Não use gradientes, vidro ou sombras em linhas e painéis.",
+      "Não transforme cada trecho em cartão, nem aninhe cartões.",
+      "Não comece a tela pelo mapa. O mapa é uma saída por linha, não a interface.",
+      "Não use cor sozinha para gravidade ou tendência.",
+      "Não anime a lista inteira, nem troque a ordem de leitura entre resumo, filtros e linhas."
+    ]
+  }
+}
