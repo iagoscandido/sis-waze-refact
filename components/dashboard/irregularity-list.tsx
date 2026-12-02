@@ -1,13 +1,23 @@
 import { IrregularityRow } from "@/components/dashboard/irregularity-row";
-import { SORT_OPTIONS, type SortKey } from "@/lib/waze/query";
+import { Pagination } from "@/components/dashboard/pagination";
+import {
+  SORT_OPTIONS,
+  type PaginatedItems,
+  type SortKey,
+} from "@/lib/waze/query";
 import type { MappedIrregularity } from "@/lib/waze/types";
 
 type IrregularityListProps = {
-  items: MappedIrregularity[];
+  pagination: PaginatedItems<MappedIrregularity>;
+  city: string;
   sort: SortKey;
 };
 
-export function IrregularityList({ items, sort }: IrregularityListProps) {
+export function IrregularityList({
+  pagination,
+  city,
+  sort,
+}: IrregularityListProps) {
   const sortLabel =
     SORT_OPTIONS.find((option) => option.value === sort)?.label ?? "Impacto";
 
@@ -34,10 +44,20 @@ export function IrregularityList({ items, sort }: IrregularityListProps) {
       </div>
 
       <ul role="list" className="divide-y divide-rule">
-        {items.map((item, index) => (
+        {pagination.items.map((item, index) => (
           <IrregularityRow key={item.id} item={item} index={index} />
         ))}
       </ul>
+
+      <Pagination
+        city={city}
+        sort={sort}
+        page={pagination.page}
+        totalPages={pagination.totalPages}
+        start={pagination.start}
+        end={pagination.end}
+        total={pagination.total}
+      />
     </section>
   );
 }

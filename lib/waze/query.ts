@@ -2,6 +2,7 @@ import type { MappedIrregularity, SeverityLevel } from "@/lib/waze/types";
 
 export const ALL_CITIES = "Todas";
 export const DEFAULT_CITY = "Rio de Janeiro";
+export const PAGE_SIZE = 15;
 
 export const SORT_OPTIONS = [
   { value: "percentage", label: "Impacto" },
@@ -46,14 +47,51 @@ export function normalizeCity(
   return match ?? (cities.includes(DEFAULT_CITY) ? DEFAULT_CITY : ALL_CITIES);
 }
 
-export function buildHref(city: string, sort: SortKey): string {
+export function buildHref(
+  city: string,
+  sort: SortKey,
+  page = 1,
+): string {
   const params = new URLSearchParams();
 
   if (city !== DEFAULT_CITY) params.set("city", city);
   if (sort !== DEFAULT_SORT) params.set("sort", sort);
+  if (page > 1) params.set("page", String(page));
 
   const query = params.toString();
   return query ? `/?${query}` : "/";
+}
+
+export type PaginatedItems<T> = {
+  items: T[];
+  page: number;
+  totalPages: number;
+  start: number;
+  end: number;
+  total: number;
+};
+
+export function paginateItems<T>(
+  items: T[],
+  value: string | string[] | undefined,
+  pageSize = PAGE_SIZE,
+): PaginatedItems<T> {
+  const total = items.length;
+  const totalPages = Math.max(1, Math.ceil(total / pageSize));
+  const parsed = Number.parseInt(first(value) ?? "", 10);
+  const page = Number.isFinite(parsed)
+    ? Math.min(Math.max(parsed, 1), totalPages)
+    : 1;
+  const startIndex = (page - 1) * pageSize;
+
+  return {
+    items: items.slice(startIndex, startIndex + pageSize),
+    page,
+    totalPages,
+    start: total === 0 ? 0 : startIndex + 1,
+    end: Math.min(startIndex + pageSize, total),
+    total,
+  };
 }
 
 export function sortItems(
