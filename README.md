@@ -1,34 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Fora do Normal
 
-## Getting Started
+Leitura pública dos trechos com trânsito fora do normal na região metropolitana do Rio de Janeiro, a partir do feed do Waze.
 
-First, run the development server:
+## Como rodar
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Variáveis de ambiente
 
-## Learn More
+Crie um `.env` na raiz com o feed de irregularidades do Waze:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+IRREGULARITIES=https://...
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+O feed é lido no servidor em `lib/waze/data.ts`. A resposta fica em cache por dois minutos e é revalidada com a tag `waze-irregularities`. Quando o feed não traz `irregularities`, a leitura usa `jams`: o `level` vira gravidade e os níveis 0 e 1 ficam fora da lista.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Scripts
 
-## Deploy on Vercel
+```bash
+pnpm dev
+pnpm build
+pnpm start
+pnpm lint
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Estrutura
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `app/page.tsx`: entrada da página com `Suspense` e esqueleto de carregamento.
+- `components/dashboard`: resumo, filtros por cidade, ordenação, lista e estados de erro e vazio.
+- `lib/waze`: leitura do feed, normalização dos dados, formatação e links para o Waze.
+- `app/globals.css`: tema claro único, tipografia e estilos de severidade.
+- `assets/fonts`: Overpass e Overpass Mono servidas localmente.
