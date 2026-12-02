@@ -9,6 +9,7 @@ import {
   getCityCounts,
   normalizeCity,
   normalizeSort,
+  paginateItems,
   sortItems,
 } from "@/lib/waze/query";
 
@@ -33,6 +34,7 @@ export async function Dashboard({ searchParams }: DashboardProps) {
       ? result.items
       : result.items.filter((item) => item.city === city);
   const items = sortItems(filtered, sort);
+  const pagination = paginateItems(items, params.page);
 
   return (
     <div className="mx-auto w-full max-w-6xl px-4 pb-20 sm:px-6">
@@ -57,7 +59,7 @@ export async function Dashboard({ searchParams }: DashboardProps) {
       />
 
       {items.length > 0 ? (
-        <IrregularityList items={items} sort={sort} />
+        <IrregularityList pagination={pagination} city={city} sort={sort} />
       ) : (
         <EmptyState city={city} sort={sort} />
       )}
