@@ -249,7 +249,7 @@ O glifo de via é o único desenho: um SVG de 56x32, traço de 2px com pontas ar
 - Rótulo em caixa alta de 11px, valor em Overpass Mono. O total usa 2.25rem; atraso e horário usam 1.5rem. A distribuição de gravidade usa pontos coloridos com o rótulo ao lado.
 
 **Navegação**
-- Cabeçalho de 64px com o wordmark "fora do normal.", ponto em Sea Teal, link para o Waze e o indicador "dados públicos" com ponto Live Green. O rodapé repete a atribuição ao Waze e a cadência de dois minutos.
+- Cabeçalho de 64px com o wordmark "fora do normal.", ponto em Sea Teal, link para o Waze e o indicador "dados públicos" com ponto Live Green. O rodapé repete a atribuição ao Waze, a cadência de dois minutos e o crédito a Iago da Silva Candido, com links para GitHub, LinkedIn e email.
 
 ## Do's and Don'ts
 

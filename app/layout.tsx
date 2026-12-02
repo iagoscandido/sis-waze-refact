@@ -8,6 +8,14 @@ export const metadata: Metadata = {
   title: "Fora do Normal | Trânsito no Rio de Janeiro",
   description:
     "Trechos com trânsito fora do normal na região metropolitana do Rio de Janeiro, com dados públicos do Waze.",
+  authors: [
+    {
+      name: "Iago da Silva Candido",
+      url: "https://github.com/iagoscandido",
+    },
+  ],
+  creator: "Iago da Silva Candido",
+  publisher: "Iago da Silva Candido",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
